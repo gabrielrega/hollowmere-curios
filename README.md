@@ -20,6 +20,14 @@ Aunt Wren left you her curio shop at the crossroads, and a standing debt to the 
 
 Progress saves in the browser's local storage each night.
 
-## Running it
+## Play
 
-It's a single self-contained file. Open `index.html` in a browser, or enable GitHub Pages on this repo (Settings → Pages → deploy from `main`, root) to play it online. three.js r128 loads from cdnjs.
+**https://gabrielrega.github.io/hollowmere-curios/** (GitHub Pages, served from `main`).
+
+## Working on it
+
+- `src/hollowmere-curios.html` is the game's source: one self-contained page, also published as a claude.ai artifact.
+- `python3 tools/build.py` turns it into the hosted `index.html`, adding the page skeleton, icon and link-preview tags.
+- Commit both files and push to `main`; Pages redeploys within a minute or two.
+
+three.js r128 loads from cdnjs and the fonts from Google Fonts, so the page needs no other files.
