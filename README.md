@@ -31,3 +31,7 @@ Progress saves in the browser's local storage each night.
 - Commit both files and push to `main`; Pages redeploys within a minute or two.
 
 three.js r128 loads from cdnjs and the fonts from Google Fonts, so the page needs no other files.
+
+## License
+
+Source-available, not open source: see [LICENSE.md](LICENSE.md). You may read, play, change and share it for noncommercial purposes. Selling it or using it commercially needs a separate license, and using it to train or improve AI models, or in datasets for that, is not allowed. The terms are the PolyForm Noncommercial License 1.0.0 plus that AI condition. three.js and the fonts keep their own licenses.
