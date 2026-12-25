@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" shape-rendering="geometricPrecision">
+<!-- Hollowmere Curios: an elixir on the shop shelf -->
+<rect width="512" height="512" fill="#1f3a32"/>
+<path fill="#284a40" d="M0 0H512L256 240Z"/><path fill="#1a322b" d="M512 0V400L256 240Z"/><path fill="#234238" d="M0 0V400L256 240Z"/>
+<circle cx="256" cy="276" r="172" fill="#33594a"/><circle cx="256" cy="276" r="146" fill="#416d58"/>
+<!-- shelf -->
+<path fill="#9c7432" d="M0 408H512V512H0Z"/><path fill="#e3b55e" d="M0 400H512V424H0Z"/><path fill="#7d5a26" d="M0 424H512V436H0Z"/>
+<!-- glass -->
+<path fill="#d5ebe0" d="M222 150H290V206L350 246L374 306L348 372L302 402H210L164 372L138 306L162 246L222 206Z"/>
+<!-- elixir -->
+<path fill="#d9604f" d="M155 284H357L360 306L338 362L297 388H215L174 362L152 306Z"/>
+<path fill="#e2725f" d="M155 284H357L360 306L338 362L297 388H215L174 362L152 306Z"/>
+<path fill="#f29a80" d="M155 284H234L212 330L152 306Z"/>
+<path fill="#ea8069" d="M152 306L212 330L215 388L174 362Z"/>
+<path fill="#d9604f" d="M234 284H357L300 330H212Z"/>
+<path fill="#c94f45" d="M357 284L360 306L338 362L300 330Z"/>
+<path fill="#b8433d" d="M300 330L338 362L297 388H215L212 330Z"/>
+<path fill="#f8b79c" d="M155 284L180 274H332L357 284L332 294H180Z"/>
+<!-- glints -->
+<path fill="#fff" d="M176 254L212 230L200 262L172 272Z"/><path fill="#b4d3c5" d="M290 206L350 246L357 272L318 244L274 214V150H290Z"/>
+<circle cx="250" cy="316" r="10" fill="#ffd9c2"/><circle cx="282" cy="350" r="7" fill="#ffb9a0"/><circle cx="228" cy="354" r="6" fill="#ffd9c2"/>
+<!-- brass collar, cork -->
+<path fill="#e3b55e" d="M206 142H306V172H206Z"/><path fill="#f3d38c" d="M206 142H250V172H206Z"/><path fill="#b98838" d="M282 142H306V172H282Z"/>
+<path fill="#b98556" d="M222 142L216 94H296L290 142Z"/><path fill="#d3a273" d="M222 142L216 94H252V142Z"/><path fill="#e5bd92" d="M216 94L228 84H284L296 94Z"/>
+<!-- sparkles -->
+<path fill="#f6dfa4" d="M382 150L391 177L418 186L391 195L382 222L373 195L346 186L373 177Z"/><path fill="#f6dfa4" d="M124 190L130 206L146 212L130 218L124 234L118 218L102 212L118 206Z"/>
+</svg>

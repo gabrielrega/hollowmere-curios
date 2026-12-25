@@ -1,0 +1,37 @@
+{
+  "id": "/hollowmere-curios/",
+  "name": "Hollowmere Curios",
+  "short_name": "Curios",
+  "description": "A cozy fantasy shopkeeping game for your phone: haggle with adventurers, read the tavern gossip and keep the Merchants' Guild off your back.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111919",
+  "theme_color": "#111919",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

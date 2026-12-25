@@ -30,7 +30,7 @@ Progress saves in the browser's local storage each night.
 - `python3 tools/build.py` turns it into the hosted `index.html`, adding the page skeleton, icon and link-preview tags.
 - Commit both files and push to `main`; Pages redeploys within a minute or two.
 
-three.js r128 loads from cdnjs and the fonts from Google Fonts, so the page needs no other files.
+three.js r128 loads from cdnjs and the fonts from Google Fonts, and the shortcut icon comes from `icons/` through `manifest.webmanifest`. The PNGs there are rendered from `icons/icon.svg`.
 
 ## License
 
